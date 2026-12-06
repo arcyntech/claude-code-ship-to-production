@@ -1,6 +1,6 @@
 <div align="center">
 
-# Arcyn Claude Skills
+# Claude Code: Ship to Production
 
 **Production know-how for Claude Code — deploy, secure, localize and ship real web and mobile apps.**
 
@@ -9,7 +9,7 @@
 [![Skills](https://img.shields.io/badge/skills-8-2ea44f.svg)](#skills)
 [![Agents](https://img.shields.io/badge/subagents-4-8250df.svg)](#subagents)
 [![Commands](https://img.shields.io/badge/commands-3-0969da.svg)](#slash-commands)
-[![Validate](https://github.com/arcyntech/claude-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/arcyntech/claude-skills/actions/workflows/validate.yml)
+[![Validate](https://github.com/arcyntech/claude-code-ship-to-production/actions/workflows/validate.yml/badge.svg)](https://github.com/arcyntech/claude-code-ship-to-production/actions/workflows/validate.yml)
 
 </div>
 
@@ -24,26 +24,26 @@ A curated pack of **skills**, **subagents** and **slash commands** distilled fro
 Inside Claude Code:
 
 ```text
-/plugin marketplace add arcyntech/claude-skills
-/plugin install arcyn-skills@arcyntech
+/plugin marketplace add arcyntech/claude-code-ship-to-production
+/plugin install ship-to-production@arcyntech
 ```
 
 Or from your shell:
 
 ```bash
-claude plugin marketplace add arcyntech/claude-skills
-claude plugin install arcyn-skills@arcyntech
+claude plugin marketplace add arcyntech/claude-code-ship-to-production
+claude plugin install ship-to-production@arcyntech
 ```
 
-Plugin components are namespaced: skills and commands appear as `/arcyn-skills:<name>`, agents as `arcyn-skills:<name>`.
+Plugin components are namespaced: skills and commands appear as `/ship-to-production:<name>`, agents as `ship-to-production:<name>`.
 
 ### Manual copy
 
 Copy only what you want into your personal (all projects) or project-level Claude folder:
 
 ```bash
-git clone https://github.com/arcyntech/claude-skills.git
-cd claude-skills
+git clone https://github.com/arcyntech/claude-code-ship-to-production.git
+cd claude-code-ship-to-production
 
 # personal — available in every project
 cp -r skills/*   ~/.claude/skills/
@@ -102,7 +102,7 @@ So you can install many skills without bloating context. **Subagents** run in th
 
 ```text
 .claude-plugin/
-  plugin.json          # plugin manifest (arcyn-skills)
+  plugin.json          # plugin manifest (ship-to-production)
   marketplace.json     # marketplace catalog (arcyntech)
 skills/<name>/SKILL.md # + optional references/*.md
 agents/<name>.md

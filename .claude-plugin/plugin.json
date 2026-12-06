@@ -1,5 +1,5 @@
 {
-  "name": "arcyn-skills",
+  "name": "ship-to-production",
   "displayName": "Arcyn Skills",
   "version": "0.1.0",
   "description": "Skills, subagents and slash commands for shipping production web and mobile apps: VPS deploys, multi-tenant SaaS, Electron and Flutter releases, API security, demo data, launch checklists and Bangladesh-market localization.",
@@ -8,8 +8,8 @@
     "email": "contact@arcyntech.com",
     "url": "https://arcyntech.com"
   },
-  "homepage": "https://github.com/arcyntech/claude-skills",
-  "repository": "https://github.com/arcyntech/claude-skills",
+  "homepage": "https://github.com/arcyntech/claude-code-ship-to-production",
+  "repository": "https://github.com/arcyntech/claude-code-ship-to-production",
   "license": "MIT",
   "keywords": [
     "claude-code",

@@ -8,12 +8,12 @@
   },
   "plugins": [
     {
-      "name": "arcyn-skills",
+      "name": "ship-to-production",
       "source": "./",
       "description": "8 skills, 4 subagents and 3 slash commands for shipping production web and mobile apps.",
       "version": "0.1.0",
       "category": "development",
-      "homepage": "https://github.com/arcyntech/claude-skills"
+      "homepage": "https://github.com/arcyntech/claude-code-ship-to-production"
     }
   ]
 }
