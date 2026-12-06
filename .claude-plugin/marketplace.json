@@ -1,0 +1,19 @@
+{
+  "name": "arcyntech",
+  "description": "Claude Code plugins by Arcyn Tech",
+  "owner": {
+    "name": "Arcyn Tech",
+    "email": "contact@arcyntech.com",
+    "url": "https://arcyntech.com"
+  },
+  "plugins": [
+    {
+      "name": "arcyn-skills",
+      "source": "./",
+      "description": "8 skills, 4 subagents and 3 slash commands for shipping production web and mobile apps.",
+      "version": "0.1.0",
+      "category": "development",
+      "homepage": "https://github.com/arcyntech/claude-skills"
+    }
+  ]
+}

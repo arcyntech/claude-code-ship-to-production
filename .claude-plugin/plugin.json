@@ -1,0 +1,26 @@
+{
+  "name": "arcyn-skills",
+  "displayName": "Arcyn Skills",
+  "version": "0.1.0",
+  "description": "Skills, subagents and slash commands for shipping production web and mobile apps: VPS deploys, multi-tenant SaaS, Electron and Flutter releases, API security, demo data, launch checklists and Bangladesh-market localization.",
+  "author": {
+    "name": "Arcyn Tech",
+    "email": "contact@arcyntech.com",
+    "url": "https://arcyntech.com"
+  },
+  "homepage": "https://github.com/arcyntech/claude-skills",
+  "repository": "https://github.com/arcyntech/claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "subagents",
+    "deployment",
+    "docker",
+    "saas",
+    "electron",
+    "flutter",
+    "security",
+    "bangladesh"
+  ]
+}
