@@ -6,9 +6,9 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](https://code.claude.com/docs/en/plugins)
-[![Skills](https://img.shields.io/badge/skills-8-2ea44f.svg)](#skills)
+[![Skills](https://img.shields.io/badge/skills-7-2ea44f.svg)](#skills)
 [![Agents](https://img.shields.io/badge/subagents-4-8250df.svg)](#subagents)
-[![Commands](https://img.shields.io/badge/commands-3-0969da.svg)](#slash-commands)
+[![Commands](https://img.shields.io/badge/commands-2-0969da.svg)](#slash-commands)
 [![Validate](https://github.com/arcyntech/claude-code-ship-to-production/actions/workflows/validate.yml/badge.svg)](https://github.com/arcyntech/claude-code-ship-to-production/actions/workflows/validate.yml)
 
 </div>
@@ -63,7 +63,6 @@ On Windows (PowerShell) use `$HOME\.claude\skills` and `Copy-Item -Recurse`.
 | Skill | What it does |
 |---|---|
 | [`vps-docker-deploy`](skills/vps-docker-deploy/SKILL.md) | Ship any Node/MERN app to a Linux VPS: Docker Compose, Caddy/Traefik HTTPS, Mongo backups off-box, zero-downtime updates, firewall hardening. |
-| [`bangladesh-market`](skills/bangladesh-market/SKILL.md) | BDT with lakh/crore grouping, VAT and Mushak invoices, bKash/Nagad/Rocket flows with TrxID verification, +880 phones, Division/District addresses, Bangla i18n. |
 | [`saas-multi-tenant`](skills/saas-multi-tenant/SKILL.md) | Tenant isolation models, central query scoping, roles and permissions, plans with feature flags and usage limits, cross-tenant tests. |
 | [`electron-desktop-ship`](skills/electron-desktop-ship/SKILL.md) | electron-builder for Windows/macOS, auto-update, signing and notarization, ad-hoc signing for unsigned Macs, native modules per arch, CI releases. |
 | [`flutter-release`](skills/flutter-release/SKILL.md) | Versioning, Android signing, split-per-ABI APKs and AAB, unsigned iOS IPA on GitHub Actions for Sideloadly, CI to GitHub Releases. |
@@ -86,14 +85,13 @@ On Windows (PowerShell) use `$HOME\.claude\skills` and `Copy-Item -Recurse`.
 |---|---|
 | [`/ship-check`](commands/ship-check.md) `[url-or-path] [focus]` | Runs the production readiness review and returns a scorecard with blockers first. |
 | [`/seed-demo`](commands/seed-demo.md) `[scenario] [--demo-mode]` | Generates a realistic, guarded demo-data seeder, optionally with a resettable demo mode. |
-| [`/bd-localize`](commands/bd-localize.md) `[area]` | Localizes the app for Bangladesh: money, phone, address, payments, VAT, Bangla. |
 
 ## How skills work
 
 A **skill** is a folder with a `SKILL.md` file: YAML frontmatter (`name`, `description`) plus instructions, and optional reference files.
 
 1. At startup Claude Code loads only each skill's **name and description** — a few dozen tokens each.
-2. When your request matches a description ("deploy this to my VPS", "add bKash payments"), Claude loads that skill's full instructions.
+2. When your request matches a description ("deploy this to my VPS", "review my API for security holes"), Claude loads that skill's full instructions.
 3. Deeper material in `references/` is read only when the task needs it.
 
 So you can install many skills without bloating context. **Subagents** run in their own context window with a restricted tool set and return a summary, which keeps long investigations (reviews, deploy debugging) out of your main conversation. **Slash commands** are reusable prompts you trigger explicitly, with `$ARGUMENTS` filled from what you type after the command.
@@ -109,10 +107,6 @@ agents/<name>.md
 commands/<name>.md
 scripts/validate.mjs   # frontmatter + manifest validator (run in CI)
 ```
-
-## Related
-
-- **[bangladesh-kit](https://github.com/arcyntech/bangladesh-kit)** — `bd-taka`, `bd-phone`, `bd-geo` and `bangladesh-mcp`, the npm packages the `bangladesh-market` skill recommends.
 
 ## Contributing
 

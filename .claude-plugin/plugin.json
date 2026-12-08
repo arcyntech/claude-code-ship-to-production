@@ -2,7 +2,7 @@
   "name": "ship-to-production",
   "displayName": "Arcyn Skills",
   "version": "0.1.0",
-  "description": "Skills, subagents and slash commands for shipping production web and mobile apps: VPS deploys, multi-tenant SaaS, Electron and Flutter releases, API security, demo data, launch checklists and Bangladesh-market localization.",
+  "description": "Skills, subagents and slash commands for shipping production web and mobile apps: VPS deploys, multi-tenant SaaS, Electron and Flutter releases, API security, demo data and launch checklists.",
   "author": {
     "name": "Arcyn Tech",
     "email": "contact@arcyntech.com",
@@ -20,7 +20,6 @@
     "saas",
     "electron",
     "flutter",
-    "security",
-    "bangladesh"
+    "security"
   ]
 }
