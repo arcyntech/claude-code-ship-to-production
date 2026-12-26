@@ -44,6 +44,8 @@ Inspect the actual repo and (if reachable) the running environment. Every item i
 - [ ] Security headers (helmet / proxy): CSP (at least report-only), `X-Content-Type-Options`, `Referrer-Policy`, frame protection.
 - [ ] CORS restricted to known origins.
 - [ ] Rate limits on auth, OTP, password reset, search, export and any paid third-party call.
+- [ ] Every paid third-party call (AI, SMS, email, maps) has a daily cap per user, counted server-side before the call is made. A per-minute rate limit alone still allows a full day of steady abuse.
+- [ ] A spending limit is set in the provider's own dashboard where it offers one, plus an alert below that limit. If the provider has no hard limit, the app keeps its own global daily cap.
 - [ ] Request body and upload size limits.
 - [ ] `npm audit --omit=dev` (or equivalent) has no unaddressed critical/high.
 - [ ] Authorization checked server-side on every route (see `api-security-review` skill for depth).
