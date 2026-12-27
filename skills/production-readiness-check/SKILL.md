@@ -25,6 +25,7 @@ Inspect the actual repo and (if reachable) the running environment. Every item i
 - [ ] Graceful shutdown on `SIGTERM` (stop accepting, drain, close DB).
 - [ ] Process supervisor/container restart policy; memory limit set.
 - [ ] Zero-downtime deploy path and a **one-command rollback** documented.
+- [ ] The release is built from committed, pushed code: `git status --porcelain` prints nothing and `git log @{u}..` shows no unpushed commits. The live version can be traced to a commit (image tag, release name or a version field).
 
 ## 3. Logging and errors
 - [ ] Structured JSON logs (pino/winston) with level, timestamp, request ID; **no passwords, tokens, OTPs or full card/ID numbers** in logs.
@@ -45,6 +46,7 @@ Inspect the actual repo and (if reachable) the running environment. Every item i
 - [ ] CORS restricted to known origins.
 - [ ] Rate limits on auth, OTP, password reset, search, export and any paid third-party call.
 - [ ] Every paid third-party call (AI, SMS, email, maps) has a daily cap per user, counted server-side before the call is made. A per-minute rate limit alone still allows a full day of steady abuse.
+- [ ] When a paid call fails and the provider did not charge for it, the user gets that unit back, once. Timeouts stay counted unless the provider confirms there was no charge, because the call may still have gone through.
 - [ ] A spending limit is set in the provider's own dashboard where it offers one, plus an alert below that limit. If the provider has no hard limit, the app keeps its own global daily cap.
 - [ ] Request body and upload size limits.
 - [ ] `npm audit --omit=dev` (or equivalent) has no unaddressed critical/high.

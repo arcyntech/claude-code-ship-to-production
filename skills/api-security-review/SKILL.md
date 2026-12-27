@@ -35,6 +35,7 @@ Produce a findings report, not a lecture. Every finding cites `file:line`, expla
 **API4 Unrestricted Resource Consumption**
 - `express.json({ limit: '100kb' })`; multer `limits: { fileSize, files }`; pagination with a max `limit` (e.g. 100); regex inputs bounded (ReDoS); expensive endpoints (exports, PDF, AI calls, SMS) rate-limited and queued.
 - Cost abuse on paid third-party calls (AI, SMS, email): besides the rate limit, look for a daily cap per user and per IP on routes that work without login. The count must live in a shared store (Redis/DB, not process memory) and be incremented atomically before the call, so parallel requests can't slip past it. Cap the size of each call too (`max_tokens`, recipients, segments).
+- Counting before the call means a failed one uses up the user's limit. Look for a refund when the provider rejects the call or returns an error it doesn't bill for. The refund must run once per call and be atomic, and must not cover timeouts or errors the user can trigger on purpose after the provider has charged, or it becomes a way around the cap.
 - Spending limit on the provider's side: not visible in code, so ask the user to confirm it and report it as unverified until they do.
 
 **API5 Broken Function Level Authorization**

@@ -11,7 +11,7 @@
       "name": "ship-to-production",
       "source": "./",
       "description": "7 skills, 4 subagents and 2 slash commands for shipping production web and mobile apps.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "development",
       "homepage": "https://github.com/arcyntech/claude-code-ship-to-production"
     }
